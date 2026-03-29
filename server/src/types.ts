@@ -4,7 +4,7 @@ import type { WebSocket } from 'ws';
 
 export interface Player {
   name: string;
-  index: string;
+  index: number | string;
   score: number;
 }
 
@@ -18,7 +18,7 @@ export interface Question {
 export interface Game {
   id: string;
   code: string;
-  hostId: string;
+  hostId: number | string;
   questions: Question[];
   players: Player[];
   currentQuestion: number;
@@ -30,7 +30,7 @@ export interface Game {
 export interface User {
   name: string;
   password: string;
-  index: string;
+  index: number | string;
 }
 
 export interface AnswerData {
@@ -73,7 +73,7 @@ export interface AnswerRequestData {
 
 export interface RegResponse {
   name: string;
-  index: string;
+  index: number | string;
   error: boolean;
   errorText: string;
 }
@@ -130,6 +130,6 @@ export interface AnswerAcceptedResponse {
 
 export interface UpdatePlayersData {
   name: string;
-  index: string;
+  index: number | string;
   score: number;
 }
